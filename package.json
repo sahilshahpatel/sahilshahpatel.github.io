@@ -7,7 +7,7 @@
     "@astrojs/mdx": "^7.0.0",
     "astro": "^7.4.12",
     "autoprefixer": "^10.4.19",
-    "jsdom": "^24.0.0"
+    "jsdom": "^31.3.0"
   },
   "scripts": {
     "dev": "astro dev",
@@ -27,7 +27,7 @@
   },
   "homepage": "https://sahilshahpatel.com",
   "devDependencies": {
-    "@types/jsdom": "^21.1.6",
+    "@types/jsdom": "^30.0.0",
     "sass": "^1.74.1"
   }
 }
